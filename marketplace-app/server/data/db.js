@@ -14,7 +14,7 @@ const categories = [
 
 // Utilisateurs (clients gratuits)
 const users = [
-  { id: '1', email: 'user@test.com', password: '$2a$10$XQxBtPH9Jl8o0H3jqE5qOuKAT8YxLpVJ0Xt9G0tZdPGzR1qE8v5Ry', name: 'Jean Dupont', phone: '0612345678', createdAt: new Date('2024-01-15') },
+  { id: '1', email: 'user@test.com', password: '$2b$10$E4AA7Fh2zKyYSfhMVSx7g.EqBlDHRkwQxfPuHfKl7qHX8QKdPNBQW', name: 'Jean Dupont', phone: '0612345678', createdAt: new Date('2024-01-15') },
 ];
 
 // Partenaires (professionnels payants)
@@ -22,7 +22,7 @@ const partners = [
   {
     id: '1',
     email: 'restaurant@test.com',
-    password: '$2a$10$XQxBtPH9Jl8o0H3jqE5qOuKAT8YxLpVJ0Xt9G0tZdPGzR1qE8v5Ry',
+    password: '$2b$10$E4AA7Fh2zKyYSfhMVSx7g.EqBlDHRkwQxfPuHfKl7qHX8QKdPNBQW',
     businessName: 'Le Petit Bistrot',
     categoryId: '1',
     description: 'Restaurant français traditionnel avec une cuisine raffinée et un service chaleureux.',
@@ -46,7 +46,7 @@ const partners = [
   {
     id: '2',
     email: 'coiffeur@test.com',
-    password: '$2a$10$XQxBtPH9Jl8o0H3jqE5qOuKAT8YxLpVJ0Xt9G0tZdPGzR1qE8v5Ry',
+    password: '$2b$10$E4AA7Fh2zKyYSfhMVSx7g.EqBlDHRkwQxfPuHfKl7qHX8QKdPNBQW',
     businessName: 'Hair Studio Paris',
     categoryId: '2',
     description: 'Salon de coiffure moderne spécialisé dans les colorations et coupes tendance.',
@@ -72,7 +72,7 @@ const partners = [
   {
     id: '3',
     email: 'spa@test.com',
-    password: '$2a$10$XQxBtPH9Jl8o0H3jqE5qOuKAT8YxLpVJ0Xt9G0tZdPGzR1qE8v5Ry',
+    password: '$2b$10$E4AA7Fh2zKyYSfhMVSx7g.EqBlDHRkwQxfPuHfKl7qHX8QKdPNBQW',
     businessName: 'Zen Spa & Wellness',
     categoryId: '3',
     description: 'Espace bien-être luxueux proposant massages, soins du corps et rituels relaxants.',
@@ -98,7 +98,7 @@ const partners = [
   {
     id: '4',
     email: 'fitness@test.com',
-    password: '$2a$10$XQxBtPH9Jl8o0H3jqE5qOuKAT8YxLpVJ0Xt9G0tZdPGzR1qE8v5Ry',
+    password: '$2b$10$E4AA7Fh2zKyYSfhMVSx7g.EqBlDHRkwQxfPuHfKl7qHX8QKdPNBQW',
     businessName: 'FitClub Premium',
     categoryId: '5',
     description: 'Salle de sport moderne avec coaching personnalisé et cours collectifs variés.',
@@ -124,7 +124,7 @@ const partners = [
   {
     id: '5',
     email: 'beaute@test.com',
-    password: '$2a$10$XQxBtPH9Jl8o0H3jqE5qOuKAT8YxLpVJ0Xt9G0tZdPGzR1qE8v5Ry',
+    password: '$2b$10$E4AA7Fh2zKyYSfhMVSx7g.EqBlDHRkwQxfPuHfKl7qHX8QKdPNBQW',
     businessName: 'Beauty Corner',
     categoryId: '6',
     description: 'Institut de beauté proposant manucure, pédicure, épilation et soins du visage.',
