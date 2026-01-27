@@ -1,23 +1,21 @@
 import { Link } from 'react-router-dom';
 import {
   Utensils,
-  Scissors,
+  Coffee,
+  Croissant,
   Sparkles,
-  Stethoscope,
   Dumbbell,
-  Heart,
-  Car,
+  Gamepad2,
   Calendar
 } from 'lucide-react';
 
 const iconMap = {
   utensils: Utensils,
-  scissors: Scissors,
+  coffee: Coffee,
+  croissant: Croissant,
   sparkles: Sparkles,
-  stethoscope: Stethoscope,
   dumbbell: Dumbbell,
-  heart: Heart,
-  car: Car,
+  gamepad: Gamepad2,
   calendar: Calendar,
 };
 

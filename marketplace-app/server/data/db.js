@@ -2,14 +2,12 @@ const { v4: uuidv4 } = require('uuid');
 
 // Catégories disponibles
 const categories = [
-  { id: '1', name: 'Restaurants', icon: 'utensils', color: '#FF6B6B', description: 'Réservez une table' },
-  { id: '2', name: 'Coiffeurs', icon: 'scissors', color: '#4ECDC4', description: 'Prenez rendez-vous' },
-  { id: '3', name: 'Bien-être & Spa', icon: 'sparkles', color: '#A78BFA', description: 'Détente et relaxation' },
-  { id: '4', name: 'Médecins', icon: 'stethoscope', color: '#60A5FA', description: 'Consultations' },
-  { id: '5', name: 'Sport & Fitness', icon: 'dumbbell', color: '#F59E0B', description: 'Activités sportives' },
-  { id: '6', name: 'Beauté & Esthétique', icon: 'heart', color: '#EC4899', description: 'Soins beauté' },
-  { id: '7', name: 'Auto & Moto', icon: 'car', color: '#6B7280', description: 'Entretien véhicule' },
-  { id: '8', name: 'Événements', icon: 'calendar', color: '#8B5CF6', description: 'Sorties et loisirs' },
+  { id: '1', name: 'Restaurants & Fast-Food', icon: 'utensils', color: '#FF6B6B', description: 'Réservez une table' },
+  { id: '2', name: 'Bars & Cafés', icon: 'coffee', color: '#8B5CF6', description: 'Sortez boire un verre' },
+  { id: '3', name: 'Boulangeries', icon: 'croissant', color: '#F59E0B', description: 'Pains et viennoiseries' },
+  { id: '4', name: 'Beauté & Bien-être', icon: 'sparkles', color: '#EC4899', description: 'Prenez soin de vous' },
+  { id: '5', name: 'Activités & Loisirs', icon: 'gamepad', color: '#4ECDC4', description: 'Divertissez-vous' },
+  { id: '6', name: 'Sports', icon: 'dumbbell', color: '#60A5FA', description: 'Bougez et restez en forme' },
 ];
 
 // Utilisateurs (clients gratuits)

@@ -33,10 +33,10 @@ const Home = () => {
       {/* Hero Section */}
       <section className="hero">
         <div className="hero-content">
-          <h1>Tous vos besoins, <span>un seul endroit</span></h1>
+          <h1>Réservez partout, <span>gagnez à chaque fois</span></h1>
           <p>
-            Restaurants, coiffeurs, spa, médecins, sport... Réservez en quelques clics
-            auprès de milliers de professionnels près de chez vous.
+            Restaurants, bars, boulangeries, beauté, loisirs... Réservez en quelques clics
+            et cumulez des récompenses chez vos commerces préférés.
           </p>
           <div className="hero-buttons">
             <Link to="/search" className="btn btn-primary btn-lg">
@@ -51,20 +51,20 @@ const Home = () => {
         <div className="hero-visual">
           <div className="hero-cards">
             <div className="floating-card card-1">
-              <span className="emoji">🍽️</span>
+              <span className="emoji">🍔</span>
               <span>Restaurants</span>
             </div>
             <div className="floating-card card-2">
-              <span className="emoji">💇</span>
-              <span>Coiffeurs</span>
+              <span className="emoji">🍺</span>
+              <span>Bars</span>
             </div>
             <div className="floating-card card-3">
-              <span className="emoji">🧘</span>
-              <span>Bien-être</span>
+              <span className="emoji">🥐</span>
+              <span>Boulangeries</span>
             </div>
             <div className="floating-card card-4">
-              <span className="emoji">🏋️</span>
-              <span>Sport</span>
+              <span className="emoji">💆</span>
+              <span>Beauté</span>
             </div>
           </div>
         </div>
@@ -73,7 +73,7 @@ const Home = () => {
       {/* Features */}
       <section className="features">
         <div className="feature">
-          <div className="feature-icon" style={{ background: 'rgba(99, 102, 241, 0.1)', color: 'var(--primary)' }}>
+          <div className="feature-icon" style={{ background: 'rgba(255, 209, 22, 0.2)', color: '#1a1a1a' }}>
             <Clock size={24} />
           </div>
           <h3>Réservation instantanée</h3>
@@ -337,8 +337,8 @@ const Home = () => {
           align-items: center;
           gap: 0.25rem;
           font-size: 0.875rem;
-          font-weight: 500;
-          color: var(--primary);
+          font-weight: 600;
+          color: #1a1a1a;
         }
 
         .section-link:hover {
@@ -348,7 +348,7 @@ const Home = () => {
         /* CTA */
         .cta-section {
           margin: 2rem;
-          background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+          background: #1a1a1a;
           border-radius: var(--radius-xl);
           padding: 4rem 2rem;
           text-align: center;
@@ -362,22 +362,22 @@ const Home = () => {
         .cta-content h2 {
           font-size: 2rem;
           font-weight: 700;
-          color: white;
+          color: var(--primary);
           margin-bottom: 1rem;
         }
 
         .cta-content p {
-          color: rgba(255, 255, 255, 0.9);
+          color: rgba(255, 255, 255, 0.8);
           margin-bottom: 2rem;
         }
 
         .cta-content .btn {
-          background: white;
-          color: var(--primary);
+          background: var(--primary);
+          color: #1a1a1a;
         }
 
         .cta-content .btn:hover {
-          background: var(--gray-100);
+          background: var(--primary-light);
         }
 
         .loading-container {

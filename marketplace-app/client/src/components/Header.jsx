@@ -26,10 +26,7 @@ const Header = ({ onSearch }) => {
     <header className="header">
       <div className="header-inner">
         <Link to="/" className="logo">
-          <div className="logo-icon">
-            <Grid3X3 size={18} />
-          </div>
-          <span>BookAll</span>
+          <span className="logo-text">WINY</span>
         </Link>
 
         <form className="search-bar" onSubmit={handleSearch}>
